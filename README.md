@@ -1,4 +1,5 @@
 # Frontend Developer Portfolio
+file:///F:/Job%20practice/index.html#skill
 
 ## Localhost par chalayein (Windows)
 
