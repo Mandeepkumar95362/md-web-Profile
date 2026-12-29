@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" fill="none">
+  <rect width="1200" height="780" fill="#E7E1D8"/>
+  <rect x="86" y="61" width="1028" height="658" rx="8" fill="#F7F5EF"/>
+  <text x="128" y="111" fill="#252720" font-family="Georgia,serif" font-size="27" letter-spacing="-1">forma</text>
+  <text x="857" y="105" fill="#676960" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">OBJECTS</text>
+  <text x="944" y="105" fill="#676960" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">STORY</text>
+  <text x="1022" y="105" fill="#676960" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">BAG (0)</text>
+  <path d="M128 132h944" stroke="#DDDBD2"/>
+  <text x="128" y="197" fill="#797B71" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">DESIGNED FOR EVERYDAY</text>
+  <text x="128" y="246" fill="#262821" font-family="Georgia,serif" font-size="41" letter-spacing="-1.5">Useful things,</text>
+  <text x="128" y="292" fill="#8D8F84" font-family="Georgia,serif" font-size="41" letter-spacing="-1.5">beautifully made.</text>
+  <text x="128" y="325" fill="#73756B" font-family="Arial,sans-serif" font-size="12">A thoughtful edit for slower, more considered living.</text>
+  <rect x="128" y="350" width="944" height="178" rx="4" fill="#E8E5DC"/>
+  <rect x="466" y="367" width="245" height="136" rx="2" fill="#D3C8B2"/>
+  <path d="M492 385c0-17 13-30 30-30h114c17 0 30 13 30 30v101H492V385Z" fill="#BBC3A2"/>
+  <path d="M521 402h116M521 418h116M521 434h116M521 450h116M521 466h116" stroke="#9DA686" stroke-width="2"/>
+  <rect x="530" y="391" width="96" height="88" rx="44" fill="#E8E5DC"/>
+  <path d="M549 421c6-11 20-12 27-2 7-10 21-9 27 2 8 15-27 39-27 39s-35-24-27-39Z" fill="#C98B70"/>
+  <rect x="759" y="381" width="116" height="116" rx="58" fill="#D4BCA5"/>
+  <ellipse cx="817" cy="442" rx="32" ry="42" fill="#EFE9DF"/>
+  <path d="M808 409h18v18h-18z" fill="#C3AA91"/>
+  <text x="128" y="573" fill="#33352F" font-family="Arial,sans-serif" font-size="16" font-weight="700">The everyday edit</text>
+  <text x="128" y="596" fill="#8A8C82" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">LESS, BUT BETTER</text>
+  <rect x="128" y="616" width="292" height="81" rx="3" fill="#DED8CE"/>
+  <rect x="454" y="616" width="292" height="81" rx="3" fill="#E4DDD3"/>
+  <rect x="780" y="616" width="292" height="81" rx="3" fill="#D9DCD1"/>
+  <circle cx="245" cy="648" r="16" fill="#B9C1A1"/><path d="M220 682c0-13 11-24 25-24s25 11 25 24" fill="#B9C1A1"/>
+  <rect x="551" y="636" width="55" height="39" rx="5" fill="#C79578"/><path d="M558 636v-7c0-8 6-14 14-14h14c8 0 14 6 14 14v7" stroke="#C79578" stroke-width="5"/>
+  <path d="M876 662h97l-13 21h-71l-13-21Z" fill="#8F9D75"/><path d="M888 661c7-21 19-32 37-34 18 2 30 13 37 34" fill="#AEB99A"/>
+  <text x="157" y="675" fill="#46483F" font-family="Arial,sans-serif" font-size="10">CERAMIC VASE</text><text x="491" y="675" fill="#46483F" font-family="Arial,sans-serif" font-size="10">WEEKEND TOTE</text><text x="814" y="675" fill="#46483F" font-family="Arial,sans-serif" font-size="10">TABLE PLANTER</text>
+</svg>

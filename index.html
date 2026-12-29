@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The portfolio of Mandeep, a web developer building clean, responsive websites and thoughtful digital experiences."
+    />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>Mandeep — Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Mandeep, home">MD<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> WEB DEVELOPER · OPEN TO OPPORTUNITIES</p>
+          <h1><span class="highlight-word">Web Developer.</span><br /><span>Building for people.</span></h1>
+          <p class="hero-intro">
+            Hi, I'm <strong>Mandeep</strong> — I build
+            <span class="inline-highlight">clean, responsive websites</span> and thoughtful digital
+            experiences.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span>BASED IN <b>Your City, India</b></span>
+            <span>FOCUS <b>Web &amp; UI</b></span>
+          </div>
+        </div>
+        <figure class="hero-portrait">
+          <img src="mandeep.png" alt="Portrait of Mandeep, web developer" />
+          <span class="portrait-badge">WEB<br />DEVELOPER</span>
+          <figcaption class="portrait-caption"><span>HELLO, I'M</span><strong>MANDEEP</strong></figcaption>
+        </figure>
+        <a class="scroll-cue" href="#work"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="work-section section-wrap" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SELECTED PROJECTS · 01—03</p>
+            <h2>Work in progress.<br /><span>Built with purpose.</span></h2>
+          </div>
+          <p class="section-note">A few self-initiated concepts that show how I think, build and refine.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-large">
+            <a class="project-image" href="#contact" aria-label="Discuss the Focus workspace dashboard concept">
+              <img src="assets/focus-dashboard.svg" alt="Illustrated Focus task dashboard with a weekly progress chart" />
+              <span class="image-index">01 / CONCEPT</span>
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>Focus — a calmer workspace</h3><p>A dashboard concept for planning a week without the noise.</p></div>
+              <div class="project-tags"><span>React</span><span>UI DESIGN</span></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-image" href="#contact" aria-label="Discuss the Forma storefront concept">
+              <img src="assets/forma-store.svg" alt="Illustrated Forma homeware storefront with product cards" />
+              <span class="image-index">02 / CONCEPT</span>
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>Forma — considered commerce</h3><p>A clean storefront concept for everyday objects.</p></div>
+              <div class="project-tags"><span>HTML / CSS</span><span>RESPONSIVE</span></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-image" href="#contact" aria-label="Discuss the Daylight weather experience concept">
+              <img src="assets/daylight-weather.svg" alt="Illustrated Daylight weather app showing a sunny forecast" />
+              <span class="image-index">03 / CONCEPT</span>
+              <span class="image-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-details">
+              <div><h3>Daylight — weather, at a glance</h3><p>A friendly forecast concept focused on the essentials.</p></div>
+              <div class="project-tags"><span>JAVASCRIPT</span><span>ACCESSIBILITY</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="project-disclaimer">These are portfolio concepts, not client work. Replace them with your own projects before applying.</p>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="section-wrap about-inner">
+          <div class="about-label">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <span class="about-mark" aria-hidden="true">MD<span>.</span></span>
+          </div>
+          <div class="about-copy">
+            <h2>Curious by nature.<br /><span>Careful by craft.</span></h2>
+            <p>
+              I'm an early-career developer who enjoys the space where thoughtful design meets
+              reliable code. I care about the details people feel: a clear layout, a quick page,
+              a button that works for everyone.
+            </p>
+            <p>
+              Right now, I'm sharpening my frontend fundamentals, building projects and looking
+              for a team where I can learn, contribute and grow.
+            </p>
+            <a class="text-link" href="#contact">More about working together <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-aside">
+            <span class="aside-number">01</span>
+            <p>GOOD WORK IS<br />NEVER JUST<br /><b>WHAT YOU SEE.</b></p>
+            <span class="aside-line"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills-section section-wrap" id="skills">
+        <div class="section-heading skills-heading">
+          <div>
+            <p class="eyebrow">TOOLS &amp; APPROACH</p>
+            <h2>Made to work.<br /><span>Built to feel right.</span></h2>
+          </div>
+          <p class="section-note">A practical toolkit, paired with a detail-first mindset.</p>
+        </div>
+        <div class="skills-content">
+          <div class="skill-group">
+            <p class="skill-label">FRONTEND</p>
+            <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+          </div>
+          <div class="skill-group">
+            <p class="skill-label">WORKFLOW</p>
+            <div class="skill-list"><span>Git &amp; GitHub</span><span>Responsive UI</span><span>Accessibility basics</span></div>
+          </div>
+          <div class="skill-group">
+            <p class="skill-label">ALWAYS LEARNING</p>
+            <p class="learning-note">Exploring better ways to build, test and ship thoughtful web experiences.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-wrap contact-inner">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR THE RIGHT OPPORTUNITY</p>
+          <h2>Let's build<br /><span>something good.</span></h2>
+          <p class="contact-intro">Have a role, a project or a good question? I'd love to hear from you.</p>
+          <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+          <div class="contact-bottom">
+            <a class="button button-light" href="mailto:hello@example.com">Say hello <span aria-hidden="true">↗</span></a>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/your-profile/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+              <a href="https://github.com/your-username" target="_blank" rel="noreferrer">GITHUB ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="wordmark" href="#home" aria-label="Back to top">MD<span>.</span></a>
+      <p>DESIGNED &amp; BUILT WITH CARE</p>
+      <p>© <span id="year"></span> MANDEEP</p>
+    </footer>
+  </body>
+</html>

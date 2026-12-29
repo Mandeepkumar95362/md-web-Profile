@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" fill="none">
+  <rect width="1400" height="760" fill="#E8E9E1"/>
+  <rect x="108" y="77" width="1184" height="606" rx="12" fill="#F8F8F4"/>
+  <path d="M108 89a12 12 0 0 1 12-12h1160a12 12 0 0 1 12 12v44H108V89Z" fill="#F0F1EA"/>
+  <circle cx="137" cy="106" r="5" fill="#D1D3C7"/><circle cx="156" cy="106" r="5" fill="#D1D3C7"/><circle cx="175" cy="106" r="5" fill="#D1D3C7"/>
+  <rect x="151" y="155" width="208" height="525" rx="5" fill="#F0F1EA"/>
+  <rect x="177" y="183" width="25" height="25" rx="7" fill="#292B26"/>
+  <path d="M184 196h11m-5.5-5.5v11" stroke="#D3FA65" stroke-width="2"/>
+  <text x="213" y="201" fill="#262821" font-family="Arial,sans-serif" font-size="17" font-weight="700">focus</text>
+  <text x="180" y="255" fill="#96988E" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">WORKSPACE</text>
+  <rect x="171" y="273" width="183" height="38" rx="5" fill="#DFE5D1"/>
+  <circle cx="190" cy="292" r="5" fill="#809D3A"/><text x="205" y="296" fill="#35372F" font-family="Arial,sans-serif" font-size="12">Overview</text>
+  <circle cx="190" cy="335" r="5" stroke="#A8AA9F" stroke-width="1.5"/><text x="205" y="339" fill="#71736A" font-family="Arial,sans-serif" font-size="12">My tasks</text>
+  <circle cx="190" cy="378" r="5" stroke="#A8AA9F" stroke-width="1.5"/><text x="205" y="382" fill="#71736A" font-family="Arial,sans-serif" font-size="12">Projects</text>
+  <circle cx="190" cy="421" r="5" stroke="#A8AA9F" stroke-width="1.5"/><text x="205" y="425" fill="#71736A" font-family="Arial,sans-serif" font-size="12">Calendar</text>
+  <text x="395" y="189" fill="#86887F" font-family="Arial,sans-serif" font-size="11">MONDAY, MAY 19</text>
+  <text x="395" y="229" fill="#242620" font-family="Arial,sans-serif" font-size="29" font-weight="700">Good morning, Alex</text>
+  <text x="395" y="254" fill="#84867D" font-family="Arial,sans-serif" font-size="13">Here’s a little space to focus on what matters.</text>
+  <rect x="395" y="282" width="405" height="147" rx="8" fill="#F0F1EA"/>
+  <text x="419" y="310" fill="#65675F" font-family="Arial,sans-serif" font-size="11">WEEKLY PROGRESS</text>
+  <text x="419" y="360" fill="#272923" font-family="Arial,sans-serif" font-size="35" font-weight="700">72%</text>
+  <text x="419" y="390" fill="#898B82" font-family="Arial,sans-serif" font-size="11">A steady week. Keep it up.</text>
+  <circle cx="735" cy="355" r="42" stroke="#D4D6CB" stroke-width="10"/>
+  <path d="M735 313a42 42 0 1 1-39.5 56.3" stroke="#A9C957" stroke-width="10" stroke-linecap="round"/>
+  <rect x="822" y="282" width="418" height="147" rx="8" fill="#292B26"/>
+  <text x="850" y="314" fill="#B7B9AE" font-family="Arial,sans-serif" font-size="11">YOUR DAILY NOTE</text>
+  <text x="850" y="355" fill="#F7F7F2" font-family="Georgia,serif" font-size="20">“Small steps still move</text>
+  <text x="850" y="383" fill="#F7F7F2" font-family="Georgia,serif" font-size="20">you forward.”</text>
+  <rect x="395" y="453" width="845" height="196" rx="8" fill="#F0F1EA"/>
+  <text x="419" y="485" fill="#35372F" font-family="Arial,sans-serif" font-size="14" font-weight="700">Today’s priorities</text>
+  <text x="1135" y="485" fill="#85877D" font-family="Arial,sans-serif" font-size="11">VIEW ALL  →</text>
+  <path d="M419 508h800M419 553h800M419 598h800" stroke="#DCDDD3"/>
+  <circle cx="434" cy="531" r="7" stroke="#8DAB43" stroke-width="1.5"/><text x="455" y="535" fill="#3B3D36" font-family="Arial,sans-serif" font-size="12">Polish the landing page</text><text x="1092" y="535" fill="#8C8E85" font-family="Arial,sans-serif" font-size="10">DESIGN</text>
+  <circle cx="434" cy="576" r="7" fill="#B8CB82"/><path d="m431 576 2 2 4-5" stroke="#F8F8F4" stroke-width="1.5"/><text x="455" y="580" fill="#9A9C93" font-family="Arial,sans-serif" font-size="12">Review component library</text><text x="1092" y="580" fill="#8C8E85" font-family="Arial,sans-serif" font-size="10">BUILD</text>
+  <circle cx="434" cy="621" r="7" stroke="#8DAB43" stroke-width="1.5"/><text x="455" y="625" fill="#3B3D36" font-family="Arial,sans-serif" font-size="12">Write project notes</text><text x="1092" y="625" fill="#8C8E85" font-family="Arial,sans-serif" font-size="10">PLAN</text>
+</svg>
